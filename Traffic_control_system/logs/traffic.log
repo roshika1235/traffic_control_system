@@ -1,0 +1,20 @@
+2026-02-14 14:59:42,206 | INFO | Line:5 | traffic simulation started
+2026-02-14 15:00:28,992 | INFO | Line:5 | traffic simulation started
+2026-02-14 15:00:28,992 | INFO | Line:7 | Traffic signal created with vechile =120
+2026-02-14 15:00:28,992 | INFO | Line:7 | Traffic signal created with vechile =40
+2026-02-14 15:00:28,992 | INFO | Line:5 | signalcontroller started for City signal
+2026-02-14 15:00:28,992 | INFO | Line:11 | calculate green time for the city signal
+2026-02-14 15:00:28,992 | INFO | Line:7 | City signal ---> Green for 60 seconds
+2026-02-14 15:00:28,992 | INFO | Line:8 | SignalController operation completed
+2026-02-14 15:02:12,755 | INFO | Line:5 | traffic simulation started
+2026-02-14 15:02:12,755 | INFO | Line:7 | Traffic signal created with vechile =120
+2026-02-14 15:02:12,756 | INFO | Line:7 | Traffic signal created with vechile =40
+2026-02-14 15:02:12,756 | INFO | Line:5 | signalcontroller started for City signal
+2026-02-14 15:02:12,756 | INFO | Line:11 | calculate green time for the city signal
+2026-02-14 15:02:12,756 | INFO | Line:7 | City signal ---> Green for 60 seconds
+2026-02-14 15:02:12,756 | INFO | Line:8 | SignalController operation completed
+2026-02-14 15:02:12,756 | INFO | Line:5 | signalcontroller started for highway signal
+2026-02-14 15:02:12,756 | INFO | Line:11 | calculating green time from highway signal
+2026-02-14 15:02:12,756 | INFO | Line:7 | highway signal ---> Green for 90 seconds
+2026-02-14 15:02:12,756 | INFO | Line:8 | SignalController operation completed
+2026-02-14 15:02:12,756 | INFO | Line:16 | simulation completed
